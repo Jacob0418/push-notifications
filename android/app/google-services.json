@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "692760910255",
+    "project_id": "push-notifications-37ef7",
+    "storage_bucket": "push-notifications-37ef7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692760910255:android:3b48ce48f1a132bd04b75a",
+        "android_client_info": {
+          "package_name": "com.example.turismo_notificaciones"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvj7Z3FT0XT9IOx5WMCBH8WR22SwdoXuM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
